@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Quotation - Zinnov Confluence 2026 - Vantive</title>
+<style>
+  :root {
+    --brand: #0b3d6b;
+    --brand-accent: #1f77c4;
+    --ink: #1f2933;
+    --muted: #667085;
+    --line: #e3e8ef;
+    --soft: #f5f8fc;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    color: var(--ink);
+    font-family: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    background: #eef2f7;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 16px auto;
+    padding: 15mm 16mm 12mm;
+    background: #fff;
+    box-shadow: 0 8px 30px rgba(16, 42, 67, 0.12);
+    position: relative;
+  }
+
+  /* Header */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 16px;
+    border-bottom: 3px solid var(--brand);
+  }
+
+  .brand-name {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: var(--brand);
+    margin: 0;
+  }
+
+  .brand-tag {
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+    letter-spacing: 0.3px;
+  }
+
+  .doc-title {
+    text-align: right;
+  }
+
+  .doc-title h2 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 3px;
+    color: var(--brand-accent);
+    text-transform: uppercase;
+  }
+
+  .doc-title .meta {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .doc-title .meta b { color: var(--ink); }
+
+  /* Party blocks */
+  .parties {
+    display: flex;
+    gap: 18px;
+    margin-top: 16px;
+  }
+
+  .party {
+    flex: 1;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+
+  .party h3 {
+    margin: 0 0 8px;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--brand-accent);
+  }
+
+  .party .name {
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .party p {
+    margin: 2px 0;
+    color: var(--ink);
+  }
+
+  .party .label {
+    color: var(--muted);
+    font-size: 11px;
+  }
+
+  /* Items table */
+  table.items {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+  }
+
+  table.items thead th {
+    background: var(--brand);
+    color: #fff;
+    font-size: 11px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    padding: 11px 12px;
+    text-align: left;
+  }
+
+  table.items thead th.num,
+  table.items thead th.right { text-align: right; }
+  table.items thead th.center { text-align: center; }
+
+  table.items tbody td {
+    padding: 11px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+
+  table.items tbody td.right { text-align: right; }
+  table.items tbody td.center { text-align: center; }
+
+  table.items tbody td .desc-title { font-weight: 600; }
+  table.items tbody td .desc-sub {
+    color: var(--muted);
+    font-size: 11.5px;
+    margin-top: 3px;
+  }
+
+  /* Totals */
+  .summary {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+    gap: 24px;
+  }
+
+  .words {
+    flex: 1;
+    align-self: flex-end;
+  }
+
+  .words .label {
+    font-size: 11px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .words .value {
+    font-weight: 600;
+    margin-top: 3px;
+  }
+
+  .totals {
+    width: 300px;
+  }
+
+  .totals .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 4px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .totals .row.grand {
+    background: var(--brand);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin-top: 6px;
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .totals .row .lbl { color: var(--muted); }
+  .totals .row.grand .lbl { color: #fff; }
+
+  /* Notes / terms */
+  .section {
+    margin-top: 18px;
+    display: flex;
+    gap: 22px;
+  }
+
+  .terms { flex: 1.4; }
+  .payment { flex: 1; }
+
+  .section h4 {
+    margin: 0 0 8px;
+    font-size: 12px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--brand-accent);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 6px;
+  }
+
+  .terms ol {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--ink);
+  }
+
+  .terms li { margin-bottom: 3px; }
+
+  .payment p { margin: 4px 0; }
+  .payment .k { color: var(--muted); display: inline-block; min-width: 110px; }
+
+  /* Signature */
+  .signoff {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 20px;
+  }
+
+  .thanks { color: var(--muted); font-style: italic; }
+
+  .sign-box { text-align: center; }
+  .sign-line {
+    width: 200px;
+    border-top: 1px solid var(--ink);
+    margin: 34px auto 6px;
+  }
+  .sign-box .who { font-weight: 600; }
+  .sign-box .role { color: var(--muted); font-size: 11px; }
+
+  .footer {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    color: var(--muted);
+    font-size: 10.5px;
+  }
+
+  @media print {
+    html, body { background: #fff; }
+    .page { margin: 0; box-shadow: none; width: auto; min-height: auto; }
+  }
+
+  @page { size: A4; margin: 0; }
+</style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="header">
+      <div>
+        <h1 class="brand-name">GIPZONICS TECHNO LABS LLP</h1>
+        <div class="brand-tag">Zinnov Confluence 2026 &middot; Registration &amp; Passes</div>
+      </div>
+      <div class="doc-title">
+        <h2>Quotation</h2>
+        <div class="meta">
+          <div><b>Quotation No.:</b> GTL/QTN/2026/0001</div>
+          <div><b>Date:</b> 14 July 2026</div>
+          <div><b>Valid Until:</b> 13 August 2026</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="parties">
+      <div class="party">
+        <h3>From</h3>
+        <div class="name">GIPZONICS TECHNO LABS LLP</div>
+        <p>#1704, Aditya, 5th Cross, Water Tank Road,</p>
+        <p>I Stage, Kumarswamy Layout,</p>
+        <p>Bangalore - 560078, Karnataka, INDIA</p>
+        <p style="margin-top:8px;"><span class="label">GSTIN:</span> 29AAOFG8299B1ZT</p>
+        <p><span class="label">Point of Contact:</span> ANUPKUMAR PATIL</p>
+      </div>
+      <div class="party">
+        <h3>Quotation For</h3>
+        <div class="name">Vantive</div>
+        <p class="label">Attn: Accounts / Procurement</p>
+        <p style="margin-top:8px;">Subject: Delegate passes for<br />Zinnov Confluence 2026</p>
+        <p style="margin-top:8px;"><span class="label">Payment Mode:</span> Online</p>
+      </div>
+    </div>
+
+    <table class="items">
+      <thead>
+        <tr>
+          <th class="center" style="width:6%;">#</th>
+          <th style="width:46%;">Description</th>
+          <th class="center" style="width:10%;">Qty</th>
+          <th class="right" style="width:19%;">Unit Price (INR)</th>
+          <th class="right" style="width:19%;">Amount (INR)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="center">1</td>
+          <td>
+            <div class="desc-title">10 passes for Zinnov Confluence 2026</div>
+            <div class="desc-sub">Delegate registration passes &mdash; Zinnov Confluence 2026</div>
+          </td>
+          <td class="center">10</td>
+          <td class="right">25,500.00</td>
+          <td class="right">2,55,000.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="summary">
+      <div class="words">
+        <div class="label">Amount in Words</div>
+        <div class="value">Indian Rupees Three Lakh Nine Hundred Only</div>
+      </div>
+      <div class="totals">
+        <div class="row"><span class="lbl">Subtotal</span><span>&#8377; 2,55,000.00</span></div>
+        <div class="row"><span class="lbl">GST @ 18%</span><span>&#8377; 45,900.00</span></div>
+        <div class="row grand"><span class="lbl">Grand Total</span><span>&#8377; 3,00,900.00</span></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="terms">
+        <h4>Terms &amp; Conditions</h4>
+        <ol>
+          <li>This quotation is valid for 30 days from the date of issue.</li>
+          <li>Prices are quoted in Indian Rupees (INR) and are exclusive of GST; GST @ 18% has been added above.</li>
+          <li>GST is shown as a consolidated 18% and will be issued as CGST + SGST or IGST on the tax invoice based on the place of supply.</li>
+          <li>Passes are non-transferable outside the purchasing organisation and non-refundable once confirmed.</li>
+          <li>A GST tax invoice will be issued upon receipt of payment.</li>
+          <li>Passes will be confirmed and delegate details collected after payment realisation.</li>
+        </ol>
+      </div>
+      <div class="payment">
+        <h4>Payment Details</h4>
+        <p><span class="k">Mode</span> Online payment</p>
+        <p><span class="k">Payable To</span> GIPZONICS TECHNO LABS LLP</p>
+        <p><span class="k">Amount Due</span> &#8377; 3,00,900.00 (incl. GST)</p>
+        <p><span class="k">Reference</span> GTL/QTN/2026/0001</p>
+        <p style="margin-top:8px;color:var(--muted);font-size:11px;">A secure online payment link / bank details will be shared on confirmation of this quotation.</p>
+      </div>
+    </div>
+
+    <div class="signoff">
+      <div class="thanks">Thank you for your business.</div>
+      <div class="sign-box">
+        <div class="sign-line"></div>
+        <div class="who">ANUPKUMAR PATIL</div>
+        <div class="role">Authorised Signatory &middot; GIPZONICS TECHNO LABS LLP</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      GIPZONICS TECHNO LABS LLP &middot; GSTIN 29AAOFG8299B1ZT &middot; #1704, Aditya, 5th Cross, Water Tank Road, I Stage, Kumarswamy Layout, Bangalore - 560078, KA, INDIA
+      <br />This is a computer-generated quotation and is not a tax invoice.
+    </div>
+
+  </div>
+</body>
+</html>
